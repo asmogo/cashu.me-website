@@ -69,7 +69,7 @@ export function MobileDrawerContent({
         </nav>
         <DrawerFooter className="gap-3">
           <AppStoreBadge
-            href={siteConfig.links.testflight}
+            href={siteConfig.links.appStore}
             className="w-full justify-center"
           />
           <GooglePlayBadge className="w-full justify-center" />

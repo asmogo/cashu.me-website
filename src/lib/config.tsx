@@ -26,8 +26,7 @@ const links = {
     "https://primal.net/p/nprofile1qqs0y3tvskgs9gpgxxu5ahgz3fmms3rzmxt504qceqtz4a6pdgfwlkghwl6j8",
   twitter: "https://x.com/CashuBTC",
   opencash: "http://opencash.dev/",
-  // iOS is in public beta; Android is available on Google Play.
-  testflight: "https://testflight.apple.com/join/DT1xF1y4",
+  appStore: "https://apps.apple.com/app/cashu-me/id6787133197",
   googlePlay:
     "https://play.google.com/store/apps/details?id=com.cashu.me",
 };
@@ -137,7 +136,7 @@ export const siteConfig = {
       {
         label: "Wallet",
         links: [
-          { label: "iOS (TestFlight)", href: links.testflight },
+          { label: "iOS (App Store)", href: links.appStore },
           {
             label: "Android (Google Play)",
             href: links.googlePlay,

@@ -14,7 +14,7 @@ import { useEffect, useState } from "react";
 
 const NAV_ICONS = [
   { label: "View source on GitHub", href: siteConfig.links.repo, icon: Icons.github },
-  { label: "Get the iOS app", href: siteConfig.links.testflight, icon: Icons.apple },
+  { label: "Get the iOS app", href: siteConfig.links.appStore, icon: Icons.apple },
   { label: "Get the Android app on Google Play", href: null, icon: Icons.android },
   { label: "Open in browser", href: siteConfig.links.wallet, icon: Globe },
 ];
