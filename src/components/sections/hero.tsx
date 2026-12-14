@@ -178,7 +178,7 @@ export function Hero() {
           className="motion-reveal mx-auto mt-12 flex w-full max-w-xs flex-col items-stretch gap-3 sm:w-auto sm:max-w-none sm:flex-row sm:flex-wrap sm:items-center sm:justify-center sm:gap-4"
         >
           <AppStoreBadge
-            href={siteConfig.links.testflight}
+            href={siteConfig.links.appStore}
             className="w-full justify-center sm:w-auto"
           />
           <GooglePlayBadge className="w-full justify-center sm:w-auto" />
